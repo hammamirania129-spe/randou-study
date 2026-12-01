@@ -87,9 +87,12 @@ Then run:
 dotnet ef database update
 dotnet run
 ```
+### Local Development URLs
 
-- API: http://localhost:5038
-- Swagger: http://localhost:5038/swagger
+Available after starting the backend locally:
+
+- API Base URL: `http://localhost:5038/api`
+- Swagger UI: `http://localhost:5038/swagger`
 
 ### Frontend
 
