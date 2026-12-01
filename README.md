@@ -14,6 +14,8 @@ Discover our project presentation and application screenshots on LinkedIn.
 
 [View RanDou Study on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533285464380776448/)
 
+[📄 View Project Presentation (PDF)](./RanDou_Study_Presentation.pdf)
+
 ## 👥 Team
 
 - Rania Hammami
